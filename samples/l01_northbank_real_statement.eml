@@ -1,0 +1,37 @@
+Return-Path: statements@northbank.co.uk
+Received: from mail.example-relay.net (198.51.100.23) by mx.brightwell.co.uk;
+ Thu, 03 Dec 2026 09:14:00 +0000
+Authentication-Results: mx.brightwell.co.uk; spf=pass
+ smtp.mailfrom=northbank.co.uk; dkim=pass header.d=northbank.co.uk; dmarc=pass
+ header.from=northbank.co.uk
+From: Northbank <statements@northbank.co.uk>
+To: j.smith@brightwell.co.uk
+Subject: Your December statement is ready
+Date: Thu, 03 Dec 2026 09:14:00 +0000
+Message-ID: <l01_northbank_real_statement@sample.phish-analyst>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============1407666178057266906=="
+
+--===============1407666178057266906==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Hello Jamie,
+
+Your December statement is ready to view in online banking.
+https://www.northbank.co.uk/statements
+
+We will never ask for your password by email.
+
+--===============1407666178057266906==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Hello Jamie,</p><p>Your December statement is ready to view in=
+ online banking.</p>
+<p><a href=3D"https://www.northbank.co.uk/statements">View statement</a></p>
+<p>We will never ask for your password by email.</p></body></html>
+
+--===============1407666178057266906==--

@@ -1,0 +1,6 @@
+# Core has no dependencies (standard library only).
+# AI providers (only needed for --ai anthropic / openai / ollama):
+anthropic>=0.40
+openai>=1.50
+# Tests:
+pytest>=8

@@ -1,0 +1,34 @@
+Return-Path: priya.shah@brightwell.co.uk
+Received: from mail.example-relay.net (198.51.100.23) by mx.brightwell.co.uk;
+ Thu, 03 Dec 2026 09:14:00 +0000
+Authentication-Results: mx.brightwell.co.uk; spf=pass
+ smtp.mailfrom=brightwell.co.uk; dkim=pass header.d=brightwell.co.uk;
+ dmarc=pass header.from=brightwell.co.uk
+From: Priya Shah <priya.shah@brightwell.co.uk>
+To: j.smith@brightwell.co.uk
+Subject: Photos from the site visit
+Date: Thu, 03 Dec 2026 09:14:00 +0000
+Message-ID: <l07_colleague_photos_zip@sample.phish-analyst>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============4353206636090230050=="
+
+--===============4353206636090230050==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Hi Jamie, photos from Tuesday's site visit attached as a zip. Cheers, Priya
+
+--===============4353206636090230050==
+Content-Type: application/zip
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="site_visit_photos.zip"
+MIME-Version: 1.0
+
+UEsDBBQAAAAAAMSAhF3pGuhGAwAAAAMAAAALAAAAc2l0ZV8wMS5qcGdqcGdQSwMEFAAAAAAAxICE
+Xeka6EYDAAAAAwAAAAsAAABzaXRlXzAyLmpwZ2pwZ1BLAwQUAAAAAADEgIRdjKYbAQUAAAAFAAAA
+CQAAAG5vdGVzLnR4dG5vdGVzUEsBAhQDFAAAAAAAxICEXeka6EYDAAAAAwAAAAsAAAAAAAAAAAAA
+AIABAAAAAHNpdGVfMDEuanBnUEsBAhQDFAAAAAAAxICEXeka6EYDAAAAAwAAAAsAAAAAAAAAAAAA
+AIABLAAAAHNpdGVfMDIuanBnUEsBAhQDFAAAAAAAxICEXYymGwEFAAAABQAAAAkAAAAAAAAAAAAA
+AIABWAAAAG5vdGVzLnR4dFBLBQYAAAAAAwADAKkAAACEAAAAAAA=
+
+--===============4353206636090230050==--

@@ -1,0 +1,38 @@
+Return-Path: hr@brightwell-payroll.com
+Received: from mail.example-relay.net (198.51.100.23) by mx.brightwell.co.uk;
+ Thu, 03 Dec 2026 09:14:00 +0000
+Authentication-Results: mx.brightwell.co.uk; spf=pass
+ smtp.mailfrom=brightwell-payroll.com; dkim=pass
+ header.d=brightwell-payroll.com; dmarc=pass
+ header.from=brightwell-payroll.com
+From: Brightwell HR <hr@brightwell-payroll.com>
+To: j.smith@brightwell.co.uk
+Subject: December payslip and pay rise letter
+Date: Thu, 03 Dec 2026 09:14:00 +0000
+Message-ID: <p06_payroll_zip_script@sample.phish-analyst>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============4738237384849932976=="
+
+--===============4738237384849932976==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Hi,
+
+Please find your December payslip and pay rise letter attached. Open it today=
+ as the link expires soon.
+
+HR Team
+
+--===============4738237384849932976==
+Content-Type: application/zip
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="Payslip_December.zip"
+MIME-Version: 1.0
+
+UEsDBBQAAAAAAMSAhF0ApBFIHgAAAB4AAAAXAAAAUGF5c2xpcF9EZWNlbWJlci5wZGYuanMvLyBo
+YXJtbGVzcyBzYW1wbGUgcGxhY2Vob2xkZXJQSwECFAMUAAAAAADEgIRdAKQRSB4AAAAeAAAAFwAA
+AAAAAAAAAAAAgAEAAAAAUGF5c2xpcF9EZWNlbWJlci5wZGYuanNQSwUGAAAAAAEAAQBFAAAAUwAA
+AAAA
+
+--===============4738237384849932976==--

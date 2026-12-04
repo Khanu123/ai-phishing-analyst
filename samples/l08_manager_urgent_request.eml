@@ -1,0 +1,22 @@
+Return-Path: tom.reed@brightwell.co.uk
+Received: from mail.example-relay.net (198.51.100.23) by mx.brightwell.co.uk;
+ Thu, 03 Dec 2026 09:14:00 +0000
+Authentication-Results: mx.brightwell.co.uk; spf=pass
+ smtp.mailfrom=brightwell.co.uk; dkim=pass header.d=brightwell.co.uk;
+ dmarc=pass header.from=brightwell.co.uk
+From: Tom Reed <tom.reed@brightwell.co.uk>
+To: j.smith@brightwell.co.uk
+Subject: Urgent: Q4 report
+Date: Thu, 03 Dec 2026 09:14:00 +0000
+Message-ID: <l08_manager_urgent_request@sample.phish-analyst>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Jamie,
+
+Could you send me the Q4 report today please? The board meeting moved to tomo=
+rrow morning so I need it urgently.
+
+Thanks,
+Tom

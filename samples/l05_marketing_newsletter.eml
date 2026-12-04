@@ -1,0 +1,35 @@
+Return-Path: bounce-8812@mailer.sendwave.net
+Received: from mail.example-relay.net (198.51.100.23) by mx.brightwell.co.uk;
+ Thu, 03 Dec 2026 09:14:00 +0000
+Authentication-Results: mx.brightwell.co.uk; spf=pass
+ smtp.mailfrom=coffeeclub.co.uk; dkim=pass header.d=coffeeclub.co.uk;
+ dmarc=pass header.from=coffeeclub.co.uk
+From: The Coffee Club <news@coffeeclub.co.uk>
+To: j.smith@brightwell.co.uk
+Subject: This month's new roasts
+Date: Thu, 03 Dec 2026 09:14:00 +0000
+Message-ID: <l05_marketing_newsletter@sample.phish-analyst>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============4569257475501831760=="
+
+--===============4569257475501831760==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Three new single-origin roasts are in. Read more: https://click.sendwave.net/=
+c/8812/roasts
+Unsubscribe: https://click.sendwave.net/u/8812
+
+--===============4569257475501831760==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><h1>New roasts are in</h1><p>Three new single-origin coffees for =
+December.</p>
+<p><a href=3D"https://click.sendwave.net/c/8812/roasts">Read more</a> =C2=B7
+<a href=3D"https://click.sendwave.net/u/8812">Unsubscribe</a></p></body></htm=
+l>
+
+--===============4569257475501831760==--

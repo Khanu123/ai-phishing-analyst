@@ -1,0 +1,37 @@
+Return-Path: accounts@greenleafsupplies.co.uk
+Received: from mail.example-relay.net (198.51.100.23) by mx.brightwell.co.uk;
+ Thu, 03 Dec 2026 09:14:00 +0000
+Authentication-Results: mx.brightwell.co.uk; spf=pass
+ smtp.mailfrom=greenleafsupplies.co.uk; dkim=pass
+ header.d=greenleafsupplies.co.uk; dmarc=pass
+ header.from=greenleafsupplies.co.uk
+From: Greenleaf Supplies <accounts@greenleafsupplies.co.uk>
+To: j.smith@brightwell.co.uk
+Subject: Invoice 2291 for November
+Date: Thu, 03 Dec 2026 09:14:00 +0000
+Message-ID: <l04_supplier_invoice_pdf@sample.phish-analyst>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============1731765258661205960=="
+
+--===============1731765258661205960==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Hello,
+
+Please find attached invoice 2291 for November's order. Payment is due within=
+ 30 days as usual.
+
+Kind regards,
+Maria
+Greenleaf Supplies
+
+--===============1731765258661205960==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="Invoice_2291.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjQgc2FtcGxlIHBsYWNlaG9sZGVy
+
+--===============1731765258661205960==--

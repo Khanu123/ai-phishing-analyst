@@ -1,0 +1,36 @@
+Return-Path: noreply@parcelo-delivery.info
+Received: from mail.example-relay.net (198.51.100.23) by mx.brightwell.co.uk;
+ Thu, 03 Dec 2026 09:14:00 +0000
+Authentication-Results: mx.brightwell.co.uk; spf=softfail
+ smtp.mailfrom=parcelo-delivery.info; dkim=none
+ header.d=parcelo-delivery.info; dmarc=none header.from=parcelo-delivery.info
+From: Parcelo Delivery <noreply@parcelo-delivery.info>
+To: j.smith@brightwell.co.uk
+Subject: Your parcel is on hold - delivery fee unpaid
+Date: Thu, 03 Dec 2026 09:14:00 +0000
+Message-ID: <p02_parcel_delivery_fee@sample.phish-analyst>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============6023421540069934822=="
+
+--===============6023421540069934822==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+We tried to deliver your parcel today but a delivery fee of £1.99 is unpaid.
+Pay within 48 hours or your parcel will be returned to sender.
+
+Pay now: https://bit.ly/3pRclF33
+
+--===============6023421540069934822==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>We tried to deliver your parcel today but a <b>delivery fee of=
+ =C2=A31.99</b> is unpaid.</p>
+<p>Pay within 48 hours or your parcel will be returned to sender.</p>
+<p><a href=3D"https://bit.ly/3pRclF33">track.parcelo.co.uk/pay</a></p></body>=
+</html>
+
+--===============6023421540069934822==--

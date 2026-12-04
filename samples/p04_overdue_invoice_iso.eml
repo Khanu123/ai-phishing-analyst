@@ -1,0 +1,34 @@
+Return-Path: accounts@supplier-billing.net
+Received: from mail.example-relay.net (198.51.100.23) by mx.brightwell.co.uk;
+ Thu, 03 Dec 2026 09:14:00 +0000
+Authentication-Results: mx.brightwell.co.uk; spf=none
+ smtp.mailfrom=supplier-billing.net; dkim=none header.d=supplier-billing.net;
+ dmarc=none header.from=supplier-billing.net
+From: Accounts Team <accounts@supplier-billing.net>
+To: j.smith@brightwell.co.uk
+Subject: FINAL NOTICE: invoice 88213 overdue
+Date: Thu, 03 Dec 2026 09:14:00 +0000
+Message-ID: <p04_overdue_invoice_iso@sample.phish-analyst>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============2783812458923375356=="
+
+--===============2783812458923375356==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Hello,
+
+Your payment is overdue. Please review the attached invoice immediately to av=
+oid late payment penalties.
+
+Accounts Team
+
+--===============2783812458923375356==
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="Invoice_88213.pdf.iso"
+MIME-Version: 1.0
+
+Q0QwMDEgc2FtcGxlIGRpc2sgaW1hZ2UgcGxhY2Vob2xkZXI=
+
+--===============2783812458923375356==--

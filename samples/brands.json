@@ -1,0 +1,75 @@
+{
+  "Paypal": [
+    "paypal.com",
+    "paypal.co.uk"
+  ],
+  "Microsoft": [
+    "microsoft.com",
+    "microsoftonline.com",
+    "outlook.com"
+  ],
+  "Google": [
+    "google.com",
+    "gmail.com",
+    "googlemail.com"
+  ],
+  "Apple": [
+    "apple.com",
+    "icloud.com"
+  ],
+  "Amazon": [
+    "amazon.co.uk",
+    "amazon.com"
+  ],
+  "DocuSign": [
+    "docusign.com",
+    "docusign.net"
+  ],
+  "HMRC": [
+    "hmrc.gov.uk",
+    "gov.uk"
+  ],
+  "Royal Mail": [
+    "royalmail.com"
+  ],
+  "DHL": [
+    "dhl.com",
+    "dhl.co.uk"
+  ],
+  "Barclays": [
+    "barclays.co.uk",
+    "barclays.com"
+  ],
+  "HSBC": [
+    "hsbc.co.uk",
+    "hsbc.com"
+  ],
+  "Lloyds": [
+    "lloydsbank.com",
+    "lloydsbank.co.uk"
+  ],
+  "NatWest": [
+    "natwest.com"
+  ],
+  "Netflix": [
+    "netflix.com"
+  ],
+  "LinkedIn": [
+    "linkedin.com"
+  ],
+  "Dropbox": [
+    "dropbox.com"
+  ],
+  "Northbank": [
+    "northbank.co.uk"
+  ],
+  "Parcelo": [
+    "parcelo.co.uk"
+  ],
+  "Cloudmail": [
+    "cloudmail.com"
+  ],
+  "Brightwell": [
+    "brightwell.co.uk"
+  ]
+}

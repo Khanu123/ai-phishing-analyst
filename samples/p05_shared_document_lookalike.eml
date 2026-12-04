@@ -1,0 +1,35 @@
+Return-Path: no-reply@c1oudmail.com
+Received: from mail.example-relay.net (198.51.100.23) by mx.brightwell.co.uk;
+ Thu, 03 Dec 2026 09:14:00 +0000
+Authentication-Results: mx.brightwell.co.uk; spf=pass
+ smtp.mailfrom=c1oudmail.com; dkim=none header.d=c1oudmail.com; dmarc=fail
+ header.from=c1oudmail.com
+From: Cloudmail <no-reply@c1oudmail.com>
+To: j.smith@brightwell.co.uk
+Subject: Sarah shared 'Q4 Bonus Structure.xlsx' with you
+Date: Thu, 03 Dec 2026 09:14:00 +0000
+Message-ID: <p05_shared_document_lookalike@sample.phish-analyst>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============4573867159322023439=="
+
+--===============4573867159322023439==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Sarah Patel shared a document with you.
+Open: https://c1oudmail-docs.web.app/view?id=88a1
+
+--===============4573867159322023439==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Sarah Patel shared a document with you.</p>
+<p><b>Q4 Bonus Structure.xlsx</b></p>
+<p><a href=3D"https://c1oudmail-docs.web.app/view?id=3D88a1">Open in Cloudmai=
+l</a></p>
+<p style=3D"font-size:11px;color:#888">Cloudmail, 1 Example Street, London</p=
+></body></html>
+
+--===============4573867159322023439==--

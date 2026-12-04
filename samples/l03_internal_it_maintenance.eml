@@ -1,0 +1,23 @@
+Return-Path: it@brightwell.co.uk
+Received: from mail.example-relay.net (198.51.100.23) by mx.brightwell.co.uk;
+ Thu, 03 Dec 2026 09:14:00 +0000
+Authentication-Results: mx.brightwell.co.uk; spf=pass
+ smtp.mailfrom=brightwell.co.uk; dkim=pass header.d=brightwell.co.uk;
+ dmarc=pass header.from=brightwell.co.uk
+From: Brightwell IT <it@brightwell.co.uk>
+To: j.smith@brightwell.co.uk
+Subject: Planned maintenance this Saturday
+Date: Thu, 03 Dec 2026 09:14:00 +0000
+Message-ID: <l03_internal_it_maintenance@sample.phish-analyst>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi all,
+
+The VPN will be unavailable on Saturday from 08:00 to 10:00 for planned maint=
+enance.
+Details: https://intranet.brightwell.co.uk/it/maintenance
+
+Thanks,
+IT Team
