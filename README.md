@@ -6,8 +6,6 @@ An AI agent that investigates reported phishing emails the way a SOC analyst wou
 
 **▶ [Watch the 32-second demo](docs/demo.mp4)** · [Example report (Markdown)](docs/example-report.md) · [Evaluation results](docs/eval-results.md)
 
-This is the AI-agent successor to my rules-only [phishing-email-analyzer](https://github.com/Khanu123/phishing-email-analyzer).
-
 ---
 
 ## What it does
