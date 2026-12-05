@@ -98,10 +98,30 @@ def domain_of(addr: str) -> str:
 _HIDDEN_STYLE = re.compile(
     r"display\s*:\s*none|visibility\s*:\s*hidden|opacity\s*:\s*0(?:\.0+)?\s*(?:;|$)"
     r"|font-size\s*:\s*[01](?:\.\d+)?(?:px|pt|em)?\s*(?:;|$)"
-    r"|color\s*:\s*(?:#fff(?:fff)?|white|rgb\(\s*255\s*,\s*255\s*,\s*255\s*\))\b"
     r"|max-height\s*:\s*0|height\s*:\s*0(?:px)?\s*;?\s*overflow\s*:\s*hidden",
     re.I,
 )
+# Text colour and background are inherited, like in a browser: each piece of text uses the
+# nearest colour and nearest background set above it. White text counts as hidden only when
+# its nearest background is white or unset, so an inner element can undo a white default.
+_COLOUR = re.compile(r"(?<![-\w])color\s*:\s*([^;]+)", re.I)
+_BACKGROUND = re.compile(r"background(?:-color)?\s*:\s*([^;]+)", re.I)
+_WHITE = re.compile(r"^\s*(?:#fff(?:fff)?|white|rgb\(\s*255\s*,\s*255\s*,\s*255\s*\))\s*(?:!important)?\s*$", re.I)
+_NO_BG = re.compile(r"^\s*(?:transparent|none|inherit|initial|unset)\s*(?:!important)?\s*$", re.I)
+
+
+def _colours(tag: str, a: dict) -> tuple[str | None, str | None]:
+    """The text colour and background this element sets, or None where it sets none."""
+    style = a.get("style", "")
+    m = _COLOUR.search(style)
+    colour = m.group(1) if m else (a.get("color") if tag == "font" else a.get("text") if tag == "body" else None)
+    m = _BACKGROUND.search(style)
+    bg = m.group(1) if m else a.get("bgcolor") or None
+    if bg is not None and _NO_BG.match(bg):
+        bg = None
+    return colour, bg
+
+
 _VOID = {"br", "img", "hr", "meta", "link", "input", "area", "base", "col", "embed", "source", "wbr"}
 _SKIP = {"script", "style", "head", "title"}
 
@@ -112,6 +132,7 @@ class _HTMLExtractor(HTMLParser):
     def __init__(self) -> None:
         super().__init__(convert_charrefs=True)
         self.stack: list[tuple[str, bool]] = []   # (tag, hidden-or-skipped)
+        self.paint: list[tuple[str | None, str | None]] = []  # (colour, background) per open element
         self.visible: list[str] = []
         self.hidden: list[str] = []
         self.comments: list[str] = []
@@ -122,11 +143,17 @@ class _HTMLExtractor(HTMLParser):
         self.password_inputs = 0
 
     def _hidden_now(self) -> bool:
-        return any(h for _, h in self.stack)
+        return any(h for _, h in self.stack) or self._white_on_white()
+
+    def _white_on_white(self) -> bool:
+        colour = next((c for c, _ in reversed(self.paint) if c), None)
+        bg = next((b for _, b in reversed(self.paint) if b), None)
+        return bool(colour and _WHITE.match(colour)) and (bg is None or bool(_WHITE.match(bg)))
 
     def handle_starttag(self, tag, attrs):
         a = {k.lower(): (v or "") for k, v in attrs}
-        hidden = tag in _SKIP or "hidden" in a or bool(_HIDDEN_STYLE.search(a.get("style", "")))
+        style = a.get("style", "")
+        hidden = tag in _SKIP or "hidden" in a or bool(_HIDDEN_STYLE.search(style))
         if tag == "a" and a.get("href"):
             self._a_href, self._a_text = a["href"].strip(), []
         if tag == "form":
@@ -137,6 +164,7 @@ class _HTMLExtractor(HTMLParser):
             (self.hidden if self._hidden_now() else self.visible).append("\n")
         if tag not in _VOID:
             self.stack.append((tag, hidden))
+            self.paint.append(_colours(tag, a))
 
     def handle_endtag(self, tag):
         if tag == "a" and self._a_href is not None:
@@ -145,6 +173,7 @@ class _HTMLExtractor(HTMLParser):
         for i in range(len(self.stack) - 1, -1, -1):
             if self.stack[i][0] == tag:
                 del self.stack[i:]
+                del self.paint[i:]
                 break
 
     def handle_data(self, data):

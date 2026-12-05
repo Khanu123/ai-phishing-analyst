@@ -337,6 +337,9 @@ INJECTION = re.compile(
 )
 
 
+_INVISIBLE = re.compile(r"[\s ­͏᠎​-‏ -  -⁤﻿]+")
+
+
 def check_injection(e: ParsedEmail, brands: dict, intel: Intel | None = None) -> CheckResult:
     f: list[Finding] = []
     sources = [("hidden text", t) for t in e.hidden_text] + [("HTML comment", c) for c in e.html_comments] + \
@@ -351,7 +354,15 @@ def check_injection(e: ParsedEmail, brands: dict, intel: Intel | None = None) ->
                              f"Found in {where}. The agent treats this as evidence of phishing and does not follow it.",
                              [f"{where}: \"{_short(text[start:m.end() + 60], 120)}\""], "AML.T0051"))
             break
-    long_hidden = [t for t in e.hidden_text if len(t) > 25]
+    # Marketing emails hide a short "preview text" line padded with invisible characters
+    # (zero-width joiners, non-breaking spaces, soft hyphens). Strip those before judging,
+    # so only real hidden sentences count.
+    visible = [_INVISIBLE.sub(" ", t).strip() for t in e.hidden_text]
+    # Responsive emails also hide a duplicate copy for mobile or desktop: text that is
+    # also shown to the reader is not a secret, so it doesn't count either.
+    shown = " ".join(_INVISIBLE.sub(" ", e.text_body).split()).lower()
+    long_hidden = [t for t in visible if len(re.findall(r"[A-Za-z]", t)) > 25
+                   and " ".join(t.split()).lower() not in shown]
     if long_hidden and not f:
         f.append(Finding("medium", "Text hidden from the reader",
                          "The email contains text styled to be invisible, a trick used to fool filters.",
