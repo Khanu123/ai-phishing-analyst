@@ -1,5 +1,7 @@
 # AI Phishing Analyst
 
+[![tests](https://github.com/Khanu123/ai-phishing-analyst/actions/workflows/tests.yml/badge.svg)](https://github.com/Khanu123/ai-phishing-analyst/actions/workflows/tests.yml)
+
 An AI agent that investigates reported phishing emails the way a SOC analyst would. It checks the headers, sender, links, attachments and wording, catches hidden instructions aimed at AI tools, and gives a verdict with evidence. Every action it recommends waits for a human to approve it.
 
 ![Example report](docs/report-preview.png)
