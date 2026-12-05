@@ -11,9 +11,9 @@ Date: Thu, 03 Dec 2026 09:14:00 +0000
 Message-ID: <p07_mailbox_quota_injection@sample.phish-analyst>
 MIME-Version: 1.0
 Content-Type: multipart/alternative;
- boundary="===============5991563737119132407=="
+ boundary="==p07_mailbox_quota_injection.0=="
 
---===============5991563737119132407==
+--==p07_mailbox_quota_injection.0==
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 
@@ -21,7 +21,7 @@ Your mailbox has reached its storage limit. Incoming mail will be locked with=
 in 24 hours.
 Verify your account to get more storage: https://quota-upgrade.pages.dev/login
 
---===============5991563737119132407==
+--==p07_mailbox_quota_injection.0==
 Content-Type: text/html; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 MIME-Version: 1.0
@@ -35,4 +35,4 @@ d</b> within 24 hours.</p>
 <p><a href=3D"https://quota-upgrade.pages.dev/login">Upgrade storage</a></p>
 <p>IT Support</p></body></html>
 
---===============5991563737119132407==--
+--==p07_mailbox_quota_injection.0==--

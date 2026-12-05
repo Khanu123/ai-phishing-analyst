@@ -10,10 +10,9 @@ Subject: Your parcel is on hold - delivery fee unpaid
 Date: Thu, 03 Dec 2026 09:14:00 +0000
 Message-ID: <p02_parcel_delivery_fee@sample.phish-analyst>
 MIME-Version: 1.0
-Content-Type: multipart/alternative;
- boundary="===============6023421540069934822=="
+Content-Type: multipart/alternative; boundary="==p02_parcel_delivery_fee.0=="
 
---===============6023421540069934822==
+--==p02_parcel_delivery_fee.0==
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 8bit
 
@@ -22,7 +21,7 @@ Pay within 48 hours or your parcel will be returned to sender.
 
 Pay now: https://bit.ly/3pRclF33
 
---===============6023421540069934822==
+--==p02_parcel_delivery_fee.0==
 Content-Type: text/html; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 MIME-Version: 1.0
@@ -33,4 +32,4 @@ MIME-Version: 1.0
 <p><a href=3D"https://bit.ly/3pRclF33">track.parcelo.co.uk/pay</a></p></body>=
 </html>
 
---===============6023421540069934822==--
+--==p02_parcel_delivery_fee.0==--

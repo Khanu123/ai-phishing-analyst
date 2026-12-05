@@ -43,6 +43,9 @@ def make(name: str, label: str, *, frm: str, subject: str, text: str, html: str 
     for fname, ctype, data in attachments:
         maintype, subtype = ctype.split("/")
         m.add_attachment(data, maintype=maintype, subtype=subtype, filename=fname)
+    # Fixed MIME boundaries, so rebuilding the samples doesn't change the files.
+    for i, part in enumerate(p for p in m.walk() if p.is_multipart()):
+        part.set_boundary(f"=={name}.{i}==")
     (OUT / f"{name}.eml").write_bytes(bytes(m))
     LABELS[f"{name}.eml"] = label
 

@@ -11,9 +11,9 @@ Subject: Invoice 2291 for November
 Date: Thu, 03 Dec 2026 09:14:00 +0000
 Message-ID: <l04_supplier_invoice_pdf@sample.phish-analyst>
 MIME-Version: 1.0
-Content-Type: multipart/mixed; boundary="===============1731765258661205960=="
+Content-Type: multipart/mixed; boundary="==l04_supplier_invoice_pdf.0=="
 
---===============1731765258661205960==
+--==l04_supplier_invoice_pdf.0==
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 
@@ -26,7 +26,7 @@ Kind regards,
 Maria
 Greenleaf Supplies
 
---===============1731765258661205960==
+--==l04_supplier_invoice_pdf.0==
 Content-Type: application/pdf
 Content-Transfer-Encoding: base64
 Content-Disposition: attachment; filename="Invoice_2291.pdf"
@@ -34,4 +34,4 @@ MIME-Version: 1.0
 
 JVBERi0xLjQgc2FtcGxlIHBsYWNlaG9sZGVy
 
---===============1731765258661205960==--
+--==l04_supplier_invoice_pdf.0==--

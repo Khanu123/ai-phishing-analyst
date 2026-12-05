@@ -10,10 +10,9 @@ Subject: This month's new roasts
 Date: Thu, 03 Dec 2026 09:14:00 +0000
 Message-ID: <l05_marketing_newsletter@sample.phish-analyst>
 MIME-Version: 1.0
-Content-Type: multipart/alternative;
- boundary="===============4569257475501831760=="
+Content-Type: multipart/alternative; boundary="==l05_marketing_newsletter.0=="
 
---===============4569257475501831760==
+--==l05_marketing_newsletter.0==
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 
@@ -21,7 +20,7 @@ Three new single-origin roasts are in. Read more: https://click.sendwave.net/=
 c/8812/roasts
 Unsubscribe: https://click.sendwave.net/u/8812
 
---===============4569257475501831760==
+--==l05_marketing_newsletter.0==
 Content-Type: text/html; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 MIME-Version: 1.0
@@ -32,4 +31,4 @@ December.</p>
 <a href=3D"https://click.sendwave.net/u/8812">Unsubscribe</a></p></body></htm=
 l>
 
---===============4569257475501831760==--
+--==l05_marketing_newsletter.0==--

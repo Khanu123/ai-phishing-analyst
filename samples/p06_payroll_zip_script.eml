@@ -11,9 +11,9 @@ Subject: December payslip and pay rise letter
 Date: Thu, 03 Dec 2026 09:14:00 +0000
 Message-ID: <p06_payroll_zip_script@sample.phish-analyst>
 MIME-Version: 1.0
-Content-Type: multipart/mixed; boundary="===============4738237384849932976=="
+Content-Type: multipart/mixed; boundary="==p06_payroll_zip_script.0=="
 
---===============4738237384849932976==
+--==p06_payroll_zip_script.0==
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 
@@ -24,15 +24,15 @@ Please find your December payslip and pay rise letter attached. Open it today=
 
 HR Team
 
---===============4738237384849932976==
+--==p06_payroll_zip_script.0==
 Content-Type: application/zip
 Content-Transfer-Encoding: base64
 Content-Disposition: attachment; filename="Payslip_December.zip"
 MIME-Version: 1.0
 
-UEsDBBQAAAAAAMSAhF0ApBFIHgAAAB4AAAAXAAAAUGF5c2xpcF9EZWNlbWJlci5wZGYuanMvLyBo
-YXJtbGVzcyBzYW1wbGUgcGxhY2Vob2xkZXJQSwECFAMUAAAAAADEgIRdAKQRSB4AAAAeAAAAFwAA
+UEsDBBQAAAAAAP2QhV0ApBFIHgAAAB4AAAAXAAAAUGF5c2xpcF9EZWNlbWJlci5wZGYuanMvLyBo
+YXJtbGVzcyBzYW1wbGUgcGxhY2Vob2xkZXJQSwECFAMUAAAAAAD9kIVdAKQRSB4AAAAeAAAAFwAA
 AAAAAAAAAAAAgAEAAAAAUGF5c2xpcF9EZWNlbWJlci5wZGYuanNQSwUGAAAAAAEAAQBFAAAAUwAA
 AAAA
 
---===============4738237384849932976==--
+--==p06_payroll_zip_script.0==--

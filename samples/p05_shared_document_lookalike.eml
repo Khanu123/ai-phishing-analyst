@@ -11,16 +11,16 @@ Date: Thu, 03 Dec 2026 09:14:00 +0000
 Message-ID: <p05_shared_document_lookalike@sample.phish-analyst>
 MIME-Version: 1.0
 Content-Type: multipart/alternative;
- boundary="===============4573867159322023439=="
+ boundary="==p05_shared_document_lookalike.0=="
 
---===============4573867159322023439==
+--==p05_shared_document_lookalike.0==
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 Sarah Patel shared a document with you.
 Open: https://c1oudmail-docs.web.app/view?id=88a1
 
---===============4573867159322023439==
+--==p05_shared_document_lookalike.0==
 Content-Type: text/html; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 MIME-Version: 1.0
@@ -32,4 +32,4 @@ l</a></p>
 <p style=3D"font-size:11px;color:#888">Cloudmail, 1 Example Street, London</p=
 ></body></html>
 
---===============4573867159322023439==--
+--==p05_shared_document_lookalike.0==--

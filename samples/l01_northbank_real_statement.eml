@@ -11,9 +11,9 @@ Date: Thu, 03 Dec 2026 09:14:00 +0000
 Message-ID: <l01_northbank_real_statement@sample.phish-analyst>
 MIME-Version: 1.0
 Content-Type: multipart/alternative;
- boundary="===============1407666178057266906=="
+ boundary="==l01_northbank_real_statement.0=="
 
---===============1407666178057266906==
+--==l01_northbank_real_statement.0==
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
@@ -24,7 +24,7 @@ https://www.northbank.co.uk/statements
 
 We will never ask for your password by email.
 
---===============1407666178057266906==
+--==l01_northbank_real_statement.0==
 Content-Type: text/html; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 MIME-Version: 1.0
@@ -34,4 +34,4 @@ MIME-Version: 1.0
 <p><a href=3D"https://www.northbank.co.uk/statements">View statement</a></p>
 <p>We will never ask for your password by email.</p></body></html>
 
---===============1407666178057266906==--
+--==l01_northbank_real_statement.0==--

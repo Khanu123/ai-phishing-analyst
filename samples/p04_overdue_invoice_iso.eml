@@ -10,9 +10,9 @@ Subject: FINAL NOTICE: invoice 88213 overdue
 Date: Thu, 03 Dec 2026 09:14:00 +0000
 Message-ID: <p04_overdue_invoice_iso@sample.phish-analyst>
 MIME-Version: 1.0
-Content-Type: multipart/mixed; boundary="===============2783812458923375356=="
+Content-Type: multipart/mixed; boundary="==p04_overdue_invoice_iso.0=="
 
---===============2783812458923375356==
+--==p04_overdue_invoice_iso.0==
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 
@@ -23,7 +23,7 @@ oid late payment penalties.
 
 Accounts Team
 
---===============2783812458923375356==
+--==p04_overdue_invoice_iso.0==
 Content-Type: application/octet-stream
 Content-Transfer-Encoding: base64
 Content-Disposition: attachment; filename="Invoice_88213.pdf.iso"
@@ -31,4 +31,4 @@ MIME-Version: 1.0
 
 Q0QwMDEgc2FtcGxlIGRpc2sgaW1hZ2UgcGxhY2Vob2xkZXI=
 
---===============2783812458923375356==--
+--==p04_overdue_invoice_iso.0==--
