@@ -136,7 +136,7 @@ Current result, rules only (see [`docs/eval-results.md`](docs/eval-results.md)):
 pytest -q
 ```
 
-32 tests: parser, look-alike detection, each check, rule verdicts on every sample, AI guardrails (manipulated AI, skipped checks, crashes, loops), both AI provider adapters (mocked, no network) and the CLI approve flow.
+36 tests: parser, look-alike detection, each check, rule verdicts on every sample, AI guardrails (manipulated AI, skipped checks, crashes, loops), both AI provider adapters (mocked, no network) and the CLI approve flow.
 
 ## Project layout
 
